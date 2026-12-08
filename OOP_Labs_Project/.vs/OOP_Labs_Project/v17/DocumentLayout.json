@@ -32,7 +32,11 @@
               "RelativeDocumentMoniker": "..\\demo7.cpp",
               "ToolTip": "C:\\github\\OOP_labs\\demo7.cpp",
               "RelativeToolTip": "..\\demo7.cpp",
+<<<<<<< HEAD
               "ViewState": "AgIAACcAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+=======
+              "ViewState": "AgIAACEAAAAAAAAAAAAcwEEAAAABAAAAAAAAAA==",
+>>>>>>> ea3a607c8ed1f9d439a511a336cf614f355bab4a
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-08T15:39:46.751Z",
               "EditorCaption": ""

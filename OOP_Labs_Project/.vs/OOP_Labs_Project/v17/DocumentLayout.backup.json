@@ -32,7 +32,11 @@
               "RelativeDocumentMoniker": "..\\demo7.cpp",
               "ToolTip": "C:\\github\\OOP_labs\\demo7.cpp",
               "RelativeToolTip": "..\\demo7.cpp",
+<<<<<<< HEAD
               "ViewState": "AgIAACcAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+=======
+              "ViewState": "AgIAAB4AAAAAAAAAAAAcwEEAAAABAAAAAAAAAA==",
+>>>>>>> ea3a607c8ed1f9d439a511a336cf614f355bab4a
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-08T15:39:46.751Z",
               "EditorCaption": ""
@@ -47,7 +51,12 @@
               "RelativeToolTip": "..\\lab3.cpp",
               "ViewState": "AgIAABoAAAAAAAAAAAAcwCsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+<<<<<<< HEAD
               "WhenOpened": "2026-12-08T15:39:27.502Z"
+=======
+              "WhenOpened": "2026-12-08T15:39:27.502Z",
+              "EditorCaption": ""
+>>>>>>> ea3a607c8ed1f9d439a511a336cf614f355bab4a
             },
             {
               "$type": "Document",
@@ -59,7 +68,12 @@
               "RelativeToolTip": "..\\lab4.cpp",
               "ViewState": "AgIAABsAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+<<<<<<< HEAD
               "WhenOpened": "2026-12-08T15:38:54.627Z"
+=======
+              "WhenOpened": "2026-12-08T15:38:54.627Z",
+              "EditorCaption": ""
+>>>>>>> ea3a607c8ed1f9d439a511a336cf614f355bab4a
             },
             {
               "$type": "Document",
@@ -71,7 +85,12 @@
               "RelativeToolTip": "..\\lab4.h",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+<<<<<<< HEAD
               "WhenOpened": "2026-12-08T15:38:37.086Z"
+=======
+              "WhenOpened": "2026-12-08T15:38:37.086Z",
+              "EditorCaption": ""
+>>>>>>> ea3a607c8ed1f9d439a511a336cf614f355bab4a
             }
           ]
         }
