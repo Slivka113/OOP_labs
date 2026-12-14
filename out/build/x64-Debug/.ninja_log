@@ -1,0 +1,17 @@
+# ninja log v5
+33	1930	8189380353137259	CMakeFiles/oop_labs.dir/src/demo6.cpp.obj	5920559f9c4104e4
+17	1940	8189380353137259	CMakeFiles/oop_labs.dir/src/demo3.cpp.obj	21d637f4d60b3995
+12	1944	8189380353116996	CMakeFiles/oop_labs.dir/src/demo2.cpp.obj	5398be2efd3e4e1b
+22	1949	8189380353016559	CMakeFiles/oop_labs.dir/src/demo4.cpp.obj	51a2cbca69f376f9
+6	1955	8189380353137259	CMakeFiles/oop_labs.dir/src/demo1.cpp.obj	ad4abc21fd9ee26
+29	1960	8189380353137259	CMakeFiles/oop_labs.dir/src/demo5.cpp.obj	b702f6f22e9ef7da
+1960	2926	8189380362995458	CMakeFiles/oop_labs.dir/src/lab5.cpp.obj	25c24c6429f585b1
+1940	2932	8189380363096107	CMakeFiles/oop_labs.dir/src/lab1.cpp.obj	dce3e2ff00eb5612
+1955	2978	8189380363498329	CMakeFiles/oop_labs.dir/src/lab4.cpp.obj	371f0844ad66ffed
+1945	3089	8189380364607328	CMakeFiles/oop_labs.dir/src/lab2.cpp.obj	fbe179166afa3574
+1950	3326	8189380367022432	CMakeFiles/oop_labs.dir/src/lab3.cpp.obj	eef2526d56a01c9c
+1933	3411	8189380367928044	CMakeFiles/oop_labs.dir/src/demo7.cpp.obj	30c5ea7bd534a0ea
+2927	3589	8189380369739043	CMakeFiles/oop_labs.dir/src/lab6.cpp.obj	40c8e0ab1487916d
+2933	3594	8189380369739043	CMakeFiles/oop_labs.dir/src/lab7.cpp.obj	aee779f36f182b2d
+2978	3652	8189380370342103	CMakeFiles/oop_labs.dir/src/main.cpp.obj	a478203eae38c90a
+3652	4412	8189380376879216	oop_labs.exe	aff0eb93312e1770

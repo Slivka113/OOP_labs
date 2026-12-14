@@ -1,0 +1,23 @@
+﻿  demo1.cpp
+  demo2.cpp
+  demo3.cpp
+  demo4.cpp
+  demo5.cpp
+  demo6.cpp
+  demo7.cpp
+  lab1.cpp
+C:\github\OOP_labs\lab1.cpp(38,16): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\github\OOP_labs\lab1.cpp(39,16): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\github\OOP_labs\lab1.cpp(68,42): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\github\OOP_labs\lab1.cpp(69,42): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  lab2.cpp
+  lab3.cpp
+  lab4.cpp
+  lab5.cpp
+C:\github\OOP_labs\lab5.cpp(23,16): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+C:\github\OOP_labs\lab5.cpp(24,16): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  lab6.cpp
+  lab7.cpp
+  main.cpp
+  Создание кода...
+  OOP_Labs_Project.vcxproj -> C:\github\OOP_labs\OOP_Labs_Project\OOP_Labs_Project\x64\Debug\OOP_Labs_Project.exe
